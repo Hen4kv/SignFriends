@@ -1,0 +1,44 @@
+name: signfriends
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # [CORE COMPUTER VISION & AI DEPENDENCIES]
+  # camera: Mengakses hardware kamera secara native untuk menangkap frame gambar.
+  camera: ^0.11.2+1
+  # tflite_flutter: Inference engine untuk mengeksekusi model CNN SSD-MobileNetV2 secara On-Device.
+  tflite_flutter: ^0.12.0
+  # image: Library untuk image preprocessing (ekstraksi piksel, resize, dan normalisasi) ke tensor.
+  image: ^4.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # [ASSETS REGISTRATION]
+  # Mengintegrasikan model AI hasil training dan dataset label ke dalam sistem aplikasi.
+  assets:
+    - assets/images/logo.png
+    - assets/models/model_bahasa_isyarat.tflite
+    - assets/labels/labels.txt
